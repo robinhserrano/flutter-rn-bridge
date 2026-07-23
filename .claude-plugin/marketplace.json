@@ -1,0 +1,15 @@
+{
+  "name": "flutter-rn-bridge",
+  "description": "Tools for porting code between Flutter and React Native in either direction.",
+  "owner": {
+    "name": "robinhserrano",
+    "url": "https://github.com/robinhserrano"
+  },
+  "plugins": [
+    {
+      "name": "port-bridge",
+      "source": "./",
+      "description": "Assisted, idiomatic porting between Flutter and React Native (both directions), with concept-mapping references and /port, /port-analyze, /port-plan commands."
+    }
+  ]
+}

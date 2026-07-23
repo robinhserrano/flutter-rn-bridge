@@ -1,0 +1,13 @@
+{
+  "name": "port-bridge",
+  "description": "Assisted, idiomatic porting between Flutter and React Native in either direction. Read source in one framework and reimplement it in the other, backed by concept-mapping tables for widgets/components, state, navigation, styling, packages, and Dart<->TypeScript idioms.",
+  "version": "0.1.0",
+  "author": {
+    "name": "robinhserrano",
+    "url": "https://github.com/robinhserrano"
+  },
+  "homepage": "https://github.com/robinhserrano/flutter-rn-bridge",
+  "repository": "https://github.com/robinhserrano/flutter-rn-bridge",
+  "license": "MIT",
+  "keywords": ["flutter", "react-native", "expo", "dart", "porting", "migration", "cross-platform"]
+}
